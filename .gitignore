@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/videos/
+data/*.jsonl
+outputs/
+/提交步骤.md
+*.safetensors
+*.pt
+*.bin
+*.h5
