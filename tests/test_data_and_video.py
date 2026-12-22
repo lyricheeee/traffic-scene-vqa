@@ -44,6 +44,9 @@ class InferenceContractTests(unittest.TestCase):
         self.assertEqual(parse_choice("<choice>1</choice>", ["A", "B", "", ""]), 1)
         self.assertIsNone(parse_choice("<choice>2</choice>", ["A", "B", "", ""]))
         self.assertIsNone(parse_choice("unknown", ["A", "B", "", ""]))
+        self.assertEqual(parse_choice("1. Right\n可见依据", ["A", "B", "", ""]), 1)
+        self.assertEqual(parse_choice("选项 0：A", ["A", "B", "", ""]), 0)
+        self.assertIsNone(parse_choice("1. Right", ["A", "", "", ""]))
 
     def test_prompt_does_not_contain_gold(self):
         prompt = build_prompt("What happened?", ("Left", "Right", "", ""))

@@ -1,0 +1,84 @@
+{
+  "selected": 30,
+  "processed": 30,
+  "failed": 0,
+  "correct": 8,
+  "parse_failed": 3,
+  "accuracy_processed": 0.26666666666666666,
+  "accuracy_all_selected": 0.26666666666666666,
+  "by_q_type": {
+    "U": {
+      "label": "基础理解",
+      "selected": 5,
+      "n": 5,
+      "correct": 2,
+      "parse_failed": 1,
+      "accuracy": 0.4
+    },
+    "A": {
+      "label": "事件归因",
+      "selected": 5,
+      "n": 5,
+      "correct": 1,
+      "parse_failed": 0,
+      "accuracy": 0.2
+    },
+    "F": {
+      "label": "事件预测",
+      "selected": 5,
+      "n": 5,
+      "correct": 2,
+      "parse_failed": 1,
+      "accuracy": 0.4
+    },
+    "R": {
+      "label": "逆向推理",
+      "selected": 5,
+      "n": 5,
+      "correct": 1,
+      "parse_failed": 0,
+      "accuracy": 0.2
+    },
+    "C": {
+      "label": "反事实推理",
+      "selected": 5,
+      "n": 5,
+      "correct": 2,
+      "parse_failed": 1,
+      "accuracy": 0.4
+    },
+    "I": {
+      "label": "事故反思",
+      "selected": 5,
+      "n": 5,
+      "correct": 0,
+      "parse_failed": 0,
+      "accuracy": 0.0
+    }
+  },
+  "elapsed_seconds": {
+    "total_processed": 188.588,
+    "mean_per_processed": 6.286
+  },
+  "note": "空输出或无法解析的模型回答计为答错（计入 parse_failed）；处理失败另计 failed，仅进入 accuracy_all_selected 分母。",
+  "version": "v0.2",
+  "model": "Qwen/Qwen2.5-VL-3B-Instruct",
+  "strategy": "early",
+  "frames": 4,
+  "max_pixels": 401408,
+  "max_width": 960,
+  "load_in_4bit": true,
+  "selection_file": "samples\\v02_stratified30.json",
+  "model_load_seconds": 19.657,
+  "peak_vram_allocated_mb": 3235.5,
+  "environment": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "python": "3.12.10",
+    "torch": "2.11.0+cu128",
+    "transformers": "4.57.6",
+    "qwen_vl_utils": "installed",
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "cuda": "12.8",
+    "ffmpeg": "ffmpeg version 9.1-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+  }
+}

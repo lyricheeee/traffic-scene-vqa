@@ -1,5 +1,6 @@
 """Minimal upload-and-ask Gradio demo using the same inference code as evaluation."""
 
+import os
 from functools import lru_cache
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -13,7 +14,11 @@ from traffic_vqa.video import extract_frames
 
 @lru_cache(maxsize=1)
 def get_model() -> QwenVideoQA:
-    return QwenVideoQA()
+    # 可用环境变量指定本地模型目录或开启 4-bit 量化，例如显存 8GB 时设 TRAFFIC_VQA_LOAD_IN_4BIT=1
+    return QwenVideoQA(
+        model_id=os.environ.get("TRAFFIC_VQA_MODEL", "Qwen/Qwen2.5-VL-3B-Instruct"),
+        load_in_4bit=os.environ.get("TRAFFIC_VQA_LOAD_IN_4BIT", "") == "1",
+    )
 
 
 def ask(video: str | None, question: str, choices: str, count: int, strategy: str):
@@ -41,8 +46,8 @@ def ask(video: str | None, question: str, choices: str, count: int, strategy: st
         raise gr.Error(f"推理失败：{exc}") from exc
 
 
-with gr.Blocks(title="道路交通场景视频问答 v0.1") as demo:
-    gr.Markdown("# 道路交通场景理解与风险感知 · v0.1\n上传短视频并提问；结果用于课程实验，不用于实时驾驶决策。")
+with gr.Blocks(title="道路交通场景视频问答 v0.2") as demo:
+    gr.Markdown("# 道路交通场景理解与风险感知 · v0.2\n上传短视频并提问；结果用于课程实验，不用于实时驾驶决策。")
     video = gr.Video(label="交通视频（mp4）")
     question = gr.Textbox(label="问题", value="视频中最需要注意的交通参与者是谁？")
     choices = gr.Textbox(label="可选：候选答案（每行一个；留空表示开放问答）", lines=4)

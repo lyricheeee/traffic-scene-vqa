@@ -1,0 +1,15 @@
+{
+  "annotation_file": "data\\R2_test.jsonl",
+  "video_dir": "data\\videos",
+  "questions": 6075,
+  "questions_with_video": 62,
+  "distinct_missing_videos": 4081,
+  "by_q_type": {
+    "A": 1625,
+    "C": 185,
+    "F": 223,
+    "I": 148,
+    "R": 299,
+    "U": 3595
+  }
+}

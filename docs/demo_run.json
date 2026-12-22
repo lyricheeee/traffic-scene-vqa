@@ -1,0 +1,26 @@
+{
+  "run_date": "2026-12-22",
+  "app": "app.py (Gradio 6.17.3)",
+  "env": {
+    "TRAFFIC_VQA_LOAD_IN_4BIT": "1",
+    "HF_HUB_OFFLINE": "1",
+    "model": "Qwen/Qwen2.5-VL-3B-Instruct"
+  },
+  "record_id": 17732,
+  "filename": "b_11E41127kV_clip_020.mp4",
+  "q_type": "U",
+  "question": "What is the traffic condition on the road?",
+  "options": [
+    "The road is quite sparse with a few cars.",
+    "The road is congested and jammed.",
+    "The road is busy, but not congested.",
+    "There is barely any car on the road."
+  ],
+  "gold_index": 1,
+  "ui_settings": {
+    "frames": 4,
+    "strategy": "uniform"
+  },
+  "answer_text": "选项 1: The road is congested and jammed.\n\n<choice>1</choice>\n视频中显示道路上有许多车辆行驶，车头灯亮着，因此可以判断道路是拥堵的。",
+  "screenshot": "docs/images/demo_screenshot.png"
+}

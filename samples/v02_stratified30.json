@@ -1,0 +1,198 @@
+{
+  "name": "stratified_30",
+  "source": "R2_test.jsonl",
+  "rule": "按标注文件顺序遍历记录，对六类题型依次各选前 per_type 条，并要求同一批样本内视频文件名互不重复；选择只依赖标注顺序，不依赖本地已下载哪些视频。",
+  "per_type": 5,
+  "q_types": [
+    "U",
+    "A",
+    "F",
+    "R",
+    "C",
+    "I"
+  ],
+  "record_ids": [
+    17732,
+    10972,
+    23769,
+    5792,
+    9027,
+    37485,
+    27993,
+    9253,
+    10896,
+    5080,
+    41312,
+    11638,
+    229,
+    2659,
+    15875,
+    536,
+    45715,
+    32676,
+    8379,
+    9400,
+    10724,
+    2690,
+    14564,
+    15558,
+    47686,
+    14066,
+    41357,
+    6783,
+    3255,
+    360
+  ],
+  "records": [
+    {
+      "record_id": 17732,
+      "q_type": "U",
+      "vid_filename": "b_11E41127kV_clip_020.mp4"
+    },
+    {
+      "record_id": 10972,
+      "q_type": "U",
+      "vid_filename": "b_1Yi4y1s7Ex_clip_054.mp4"
+    },
+    {
+      "record_id": 23769,
+      "q_type": "U",
+      "vid_filename": "b_1UZ4y1x7w2_clip_008.mp4"
+    },
+    {
+      "record_id": 5792,
+      "q_type": "U",
+      "vid_filename": "b_1nt411E76Z_clip_020.mp4"
+    },
+    {
+      "record_id": 9027,
+      "q_type": "U",
+      "vid_filename": "b_1wJ411P7Hd_clip_040.mp4"
+    },
+    {
+      "record_id": 37485,
+      "q_type": "A",
+      "vid_filename": "b_1G7411K7oi_clip_024.mp4"
+    },
+    {
+      "record_id": 27993,
+      "q_type": "A",
+      "vid_filename": "b_1JE41147LF_clip_059.mp4"
+    },
+    {
+      "record_id": 9253,
+      "q_type": "A",
+      "vid_filename": "b_157411V7Rt_clip_011.mp4"
+    },
+    {
+      "record_id": 10896,
+      "q_type": "A",
+      "vid_filename": "b_1BJ411N7hE_clip_009.mp4"
+    },
+    {
+      "record_id": 5080,
+      "q_type": "A",
+      "vid_filename": "y_23ZW80OBD9g_clip_11.mp4"
+    },
+    {
+      "record_id": 41312,
+      "q_type": "F",
+      "vid_filename": "y_AC2R889a-LI_clip_8.mp4"
+    },
+    {
+      "record_id": 11638,
+      "q_type": "F",
+      "vid_filename": "b_1d64y1M71U_clip_010.mp4"
+    },
+    {
+      "record_id": 229,
+      "q_type": "F",
+      "vid_filename": "y_iX5wSGmT7aw_clip_15.mp4"
+    },
+    {
+      "record_id": 2659,
+      "q_type": "F",
+      "vid_filename": "y_23ZW80OBD9g_clip_13.mp4"
+    },
+    {
+      "record_id": 15875,
+      "q_type": "F",
+      "vid_filename": "y_DoiBz_oa6XA_clip_7.mp4"
+    },
+    {
+      "record_id": 536,
+      "q_type": "R",
+      "vid_filename": "b_1Yt411n7yQ_clip_020.mp4"
+    },
+    {
+      "record_id": 45715,
+      "q_type": "R",
+      "vid_filename": "b_1uK411L7sS_clip_001.mp4"
+    },
+    {
+      "record_id": 32676,
+      "q_type": "R",
+      "vid_filename": "y_bBSUY-m6D1c_clip_14.mp4"
+    },
+    {
+      "record_id": 8379,
+      "q_type": "R",
+      "vid_filename": "y_1iK4mwXxgOc_clip_6.mp4"
+    },
+    {
+      "record_id": 9400,
+      "q_type": "R",
+      "vid_filename": "y_eGJg0u9pD_s_clip_4.mp4"
+    },
+    {
+      "record_id": 10724,
+      "q_type": "C",
+      "vid_filename": "b_1f7411R7ab_clip_013.mp4"
+    },
+    {
+      "record_id": 2690,
+      "q_type": "C",
+      "vid_filename": "b_BV1PC4y1p7K9_clip_008.mp4"
+    },
+    {
+      "record_id": 14564,
+      "q_type": "C",
+      "vid_filename": "b_1h4411P7pd_clip_010.mp4"
+    },
+    {
+      "record_id": 15558,
+      "q_type": "C",
+      "vid_filename": "y_uNZiDOiorz4_clip_12.mp4"
+    },
+    {
+      "record_id": 47686,
+      "q_type": "C",
+      "vid_filename": "b_1tT4y157Mo_clip_047.mp4"
+    },
+    {
+      "record_id": 14066,
+      "q_type": "I",
+      "vid_filename": "y_6LUTxzXfQW0_clip_17.mp4"
+    },
+    {
+      "record_id": 41357,
+      "q_type": "I",
+      "vid_filename": "b_154411S7ue_clip_016.mp4"
+    },
+    {
+      "record_id": 6783,
+      "q_type": "I",
+      "vid_filename": "b_1VZ4y1j7C2_clip_012.mp4"
+    },
+    {
+      "record_id": 3255,
+      "q_type": "I",
+      "vid_filename": "c_sunp1668_1.mp4"
+    },
+    {
+      "record_id": 360,
+      "q_type": "I",
+      "vid_filename": "b_1cW411z7HJ_part1_clip_020.mp4"
+    }
+  ]
+}
